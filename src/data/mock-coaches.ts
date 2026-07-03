@@ -1,0 +1,68 @@
+import type { Coach } from "@/types";
+
+export const mockCoaches: Coach[] = [
+  {
+    id: "coach_01", name: "Lucas Fernández", email: "lucas@shapefitness.com.ar", phone: "+54 249 400-0101",
+    status: "active", specialty: "Musculación y Fuerza",
+    branchId: "branch_01", chainId: "chain_01", membersCount: 3,
+    joinedAt: "2019-09-01", experience: 7,
+    certifications: ["NSCA-CSCS", "FEA Nivel 3"],
+    bio: "Lucas es especialista en fuerza e hipertrofia con más de 7 años de experiencia en el rubro.",
+  },
+  {
+    id: "coach_02", name: "Ana García", email: "ana@shapefitness.com.ar", phone: "+54 223 400-0202",
+    status: "active", specialty: "CrossFit y Funcional",
+    branchId: "branch_02", chainId: "chain_01", membersCount: 2,
+    joinedAt: "2020-04-15", experience: 5,
+    certifications: ["CrossFit Level 2", "FEA Nivel 2"],
+    bio: "Ana es entrenadora certificada en CrossFit con pasión por el entrenamiento funcional.",
+  },
+  {
+    id: "coach_03", name: "Valentina Ruiz", email: "valentina@shapefitness.com.ar", phone: "+54 11 4372-0303",
+    status: "active", specialty: "Yoga y Pilates",
+    branchId: "branch_03", chainId: "chain_01", membersCount: 2,
+    joinedAt: "2018-03-10", experience: 9,
+    certifications: ["RYT-500", "BASI Pilates"],
+    bio: "Valentina combina yoga y pilates para mejorar la movilidad y el bienestar general.",
+  },
+  {
+    id: "coach_04", name: "Marcos Herrera", email: "marcos@atlasgym.com.ar", phone: "+54 11 4832-0404",
+    status: "active", specialty: "Entrenamiento Funcional",
+    branchId: "branch_05", chainId: "chain_02", membersCount: 2,
+    joinedAt: "2020-10-01", experience: 6,
+    certifications: ["FEA Nivel 3", "TRX Certified"],
+    bio: "Marcos diseña rutinas funcionales para deportistas y personas que buscan mejorar su condición física.",
+  },
+  {
+    id: "coach_05", name: "Florencia Méndez", email: "florencia@atlasgym.com.ar", phone: "+54 11 4785-0505",
+    status: "active", specialty: "Spinning y Cardio",
+    branchId: "branch_06", chainId: "chain_02", membersCount: 1,
+    joinedAt: "2021-05-20", experience: 4,
+    certifications: ["Maddog Athletica", "FEA Nivel 1"],
+    bio: "Florencia es especialista en ciclismo indoor y clases de cardio de alta energía.",
+  },
+  {
+    id: "coach_06", name: "Diego Castro", email: "diego@corefit.com.ar", phone: "+54 2262 40-0606",
+    status: "active", specialty: "HIIT y Boxeo",
+    branchId: "branch_08", chainId: "chain_03", membersCount: 2,
+    joinedAt: "2021-03-01", experience: 5,
+    certifications: ["Box Argentina", "FEA Nivel 2"],
+    bio: "Diego combina boxeo técnico con HIIT para trabajos de alta intensidad y coordinación.",
+  },
+  {
+    id: "coach_07", name: "Natalia Vázquez", email: "natalia@corefit.com.ar", phone: "+54 2281 40-0707",
+    status: "active", specialty: "Personal Training",
+    branchId: "branch_09", chainId: "chain_03", membersCount: 1,
+    joinedAt: "2022-04-10", experience: 3,
+    certifications: ["ACSM-CPT", "Prehabilitation Specialist"],
+    bio: "Natalia se especializa en entrenamiento personalizado y rehabilitación funcional.",
+  },
+  {
+    id: "coach_08", name: "Roberto Torres", email: "roberto@distritofitness.com.ar", phone: "+54 11 4508-0808",
+    status: "active", specialty: "Funcional y Fuerza",
+    branchId: "branch_11", chainId: "chain_04", membersCount: 2,
+    joinedAt: "2022-09-15", experience: 4,
+    certifications: ["FEA Nivel 2", "Kettlebell Argentina"],
+    bio: "Roberto diseña programas de fuerza funcional para personas de todos los niveles.",
+  },
+];

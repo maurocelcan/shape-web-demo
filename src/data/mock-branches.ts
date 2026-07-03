@@ -1,0 +1,122 @@
+import type { Branch } from "@/types";
+
+export const mockBranches: Branch[] = [
+  // ── Shape Fitness — chain_01 ──────────────────────────────────────────────
+  {
+    id: "branch_01", name: "Shape Tandil",
+    address: "Av. del Valle 1240", city: "Tandil", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 249 422-0001", email: "tandil@shapefitness.com.ar",
+    chainId: "chain_01", status: "active", membersCount: 187, coachesCount: 3, capacity: 250,
+    createdAt: "2019-08-15", openingHours: "Lun–Vie 06:00–22:00 · Sáb–Dom 08:00–20:00",
+    services: ["Musculación", "CrossFit", "Spinning", "Yoga"],
+  },
+  {
+    id: "branch_02", name: "Shape Mar del Plata",
+    address: "San Martín 2680", city: "Mar del Plata", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 223 487-0002", email: "mdp@shapefitness.com.ar",
+    chainId: "chain_01", status: "active", membersCount: 224, coachesCount: 4, capacity: 300,
+    createdAt: "2020-03-10", openingHours: "Lun–Sáb 06:00–23:00 · Dom 09:00–18:00",
+    services: ["Musculación", "CrossFit", "Boxeo", "Funcional"],
+  },
+  {
+    id: "branch_03", name: "Shape Buenos Aires Centro",
+    address: "Av. Corrientes 1580", city: "Buenos Aires", province: "CABA", country: "Argentina",
+    phone: "+54 11 4372-0003", email: "centro@shapefitness.com.ar",
+    chainId: "chain_01", status: "active", membersCount: 312, coachesCount: 6, capacity: 400,
+    createdAt: "2018-01-20", openingHours: "Lun–Vie 05:30–23:30 · Sáb 07:00–22:00 · Dom 09:00–17:00",
+    services: ["Musculación", "Yoga", "Pilates", "HIIT", "Spinning"],
+    salons: [
+      { id: "salon_03_1", name: "Salón Principal — Musculación", capacity: 80, type: "musculacion" },
+      { id: "salon_03_2", name: "Salón Spinning", capacity: 30, type: "spinning" },
+      { id: "salon_03_3", name: "Salón Yoga & Pilates", capacity: 20, type: "yoga" },
+      { id: "salon_03_4", name: "Sala HIIT", capacity: 25, type: "funcional" },
+    ],
+  },
+  {
+    id: "branch_04", name: "Shape La Plata",
+    address: "Calle 7 Nº 1420", city: "La Plata", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 221 453-0004", email: "laplata@shapefitness.com.ar",
+    chainId: "chain_01", status: "active", membersCount: 97, coachesCount: 2, capacity: 180,
+    createdAt: "2022-06-01", openingHours: "Lun–Vie 07:00–21:00 · Sáb 08:00–18:00",
+    services: ["Musculación", "Funcional"],
+  },
+  // ── Atlas Gym — chain_02 ──────────────────────────────────────────────────
+  {
+    id: "branch_05", name: "Atlas Gym Palermo",
+    address: "Thames 1895", city: "Buenos Aires", province: "CABA", country: "Argentina",
+    phone: "+54 11 4832-0005", email: "palermo@atlasgym.com.ar",
+    chainId: "chain_02", status: "active", membersCount: 198, coachesCount: 4, capacity: 280,
+    createdAt: "2020-09-01", openingHours: "Lun–Vie 06:00–23:00 · Sáb–Dom 08:00–20:00",
+    services: ["Musculación", "Funcional", "HIIT", "CrossFit"],
+    salons: [
+      { id: "salon_05_1", name: "Salón Musculación", capacity: 60, type: "musculacion" },
+      { id: "salon_05_2", name: "Salón Funcional", capacity: 30, type: "funcional" },
+    ],
+  },
+  {
+    id: "branch_06", name: "Atlas Gym Belgrano",
+    address: "Av. Cabildo 2340", city: "Buenos Aires", province: "CABA", country: "Argentina",
+    phone: "+54 11 4785-0006", email: "belgrano@atlasgym.com.ar",
+    chainId: "chain_02", status: "active", membersCount: 175, coachesCount: 3, capacity: 220,
+    createdAt: "2021-04-15", openingHours: "Lun–Sáb 07:00–22:00 · Dom 09:00–16:00",
+    services: ["Musculación", "Spinning", "Pilates"],
+  },
+  {
+    id: "branch_07", name: "Atlas Gym Olavarría",
+    address: "Rivadavia 340", city: "Olavarría", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 2284 44-0007", email: "olavarria@atlasgym.com.ar",
+    chainId: "chain_02", status: "pending", membersCount: 137, coachesCount: 2, capacity: 160,
+    createdAt: "2023-11-20", openingHours: "Lun–Vie 07:00–21:00 · Sáb 08:00–17:00",
+    services: ["Musculación", "Funcional"],
+  },
+  // ── CoreFit — chain_03 ────────────────────────────────────────────────────
+  {
+    id: "branch_08", name: "CoreFit Necochea",
+    address: "Calle 59 Nº 2780", city: "Necochea", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 2262 43-0008", email: "necochea@corefit.com.ar",
+    chainId: "chain_03", status: "active", membersCount: 115, coachesCount: 3, capacity: 150,
+    createdAt: "2021-02-10", openingHours: "Lun–Vie 07:00–21:00 · Sáb 08:00–18:00",
+    services: ["HIIT", "Boxeo", "Funcional"],
+  },
+  {
+    id: "branch_09", name: "CoreFit Azul",
+    address: "Av. 25 de Mayo 630", city: "Azul", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 2281 43-0009", email: "azul@corefit.com.ar",
+    chainId: "chain_03", status: "active", membersCount: 118, coachesCount: 2, capacity: 160,
+    createdAt: "2022-03-01", openingHours: "Lun–Vie 07:00–21:00 · Sáb 08:00–17:00",
+    services: ["Personal Training", "Funcional", "Yoga"],
+  },
+  {
+    id: "branch_10", name: "CoreFit Bahía Blanca",
+    address: "Av. Alem 801", city: "Bahía Blanca", province: "Buenos Aires", country: "Argentina",
+    phone: "+54 291 455-0010", email: "bahia@corefit.com.ar",
+    chainId: "chain_03", status: "inactive", membersCount: 107, coachesCount: 2, capacity: 180,
+    createdAt: "2023-05-15", openingHours: "Lun–Vie 06:30–22:00 · Sáb 08:00–18:00",
+    services: ["Musculación", "Funcional", "HIIT"],
+  },
+  // ── Distrito Fitness — chain_04 ───────────────────────────────────────────
+  {
+    id: "branch_11", name: "Distrito Fitness Villa del Parque",
+    address: "Nazarre 2045", city: "Buenos Aires", province: "CABA", country: "Argentina",
+    phone: "+54 11 4508-0011", email: "villaparque@distritofitness.com.ar",
+    chainId: "chain_04", status: "active", membersCount: 104, coachesCount: 2, capacity: 150,
+    createdAt: "2022-08-10", openingHours: "Lun–Vie 07:00–22:00 · Sáb 08:00–18:00",
+    services: ["Musculación", "Funcional"],
+  },
+  {
+    id: "branch_12", name: "Distrito Fitness Flores",
+    address: "Av. Rivadavia 7890", city: "Buenos Aires", province: "CABA", country: "Argentina",
+    phone: "+54 11 4612-0012", email: "flores@distritofitness.com.ar",
+    chainId: "chain_04", status: "active", membersCount: 98, coachesCount: 2, capacity: 140,
+    createdAt: "2023-02-20", openingHours: "Lun–Sáb 07:00–21:00 · Dom 09:00–15:00",
+    services: ["Musculación", "Spinning"],
+  },
+  {
+    id: "branch_13", name: "Distrito Fitness Caballito",
+    address: "Av. Honorio Pueyrredón 465", city: "Buenos Aires", province: "CABA", country: "Argentina",
+    phone: "+54 11 4903-0013", email: "caballito@distritofitness.com.ar",
+    chainId: "chain_04", status: "active", membersCount: 88, coachesCount: 2, capacity: 130,
+    createdAt: "2023-09-01", openingHours: "Lun–Vie 07:00–21:00 · Sáb 08:00–18:00",
+    services: ["Musculación", "Funcional"],
+  },
+];
